@@ -1,5 +1,5 @@
 /* Motor de desenho do onde-doi-clinica: poses -> SVG animado (SMIL, sem JavaScript na página).
- * Esqueleto e interpolação vêm do onde-doi (inematds/onde-doi, app/motor.js, commit 18b3532). Novo aqui: corpo vestido,
+ * Esqueleto e interpolação vêm do onde-doi (linnoff88-dev/onde-doi, app/motor.js, commit 18b3532). Novo aqui: corpo vestido,
  * animação contínua (cada peça se move, em vez de trocar quadros), par certo/erro e a vista "por dentro".
  * Só roda no Node, na hora de gerar. Quem usa o sistema recebe os SVG prontos. */
 const L = { tronco: 90, braco: 48, antebraco: 46, coxa: 66, canela: 64 };
@@ -69,7 +69,7 @@ const forma = (d, cor, mais) => ({ t: 'path', fixo: Object.assign({}, mais), viv
 const bola = (p, r, cor, mais) => ({ t: 'circle', fixo: Object.assign({}, mais), vivo: { cx: n1(p[0]), cy: n1(p[1]), r: n1(r), fill: cor } });
 
 const COR = { fundo: '#14141a', cena: '#4a4a55', pele: '#e3ab86', peleT: '#b98463', camisa: '#38a3c9', camisaT: '#236f8b', calca: '#4b5a86', calcaT: '#343f61', cabelo: '#4a3429',
-  tenis: '#f4f4f5', tenisT: '#a1a1aa', dor: '#ef4444', seta: '#facc15', certo: '#4ade80', erro: '#f87171', ajuda: '#2dd4bf', osso: '#f1ead9', vulto: '#5b86b5', travesseiro: '#e5e7eb' };
+  tenis: '#f4f4f5', tenisT: '#a1a1aa', dor: '#ef4444', seta: '#6c67bd', certo: '#4ade80', erro: '#f87171', ajuda: '#2dd4bf', osso: '#f1ead9', vulto: '#5b86b5', travesseiro: '#e5e7eb' };
 
 function costas(j, corr = 0) { /* curva do tronco, com deslocamento lateral */
   const c = [2 * j.meio[0] - (j.quadril[0] + j.pescoco[0]) / 2, 2 * j.meio[1] - (j.quadril[1] + j.pescoco[1]) / 2];
@@ -127,7 +127,7 @@ function corpo(mov, j, vulto) {
 /* ---------- por dentro ---------- */
 const hex = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
 const cor2 = (a, b, k) => '#' + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * k).toString(16).padStart(2, '0')).join('');
-const TENSO = '#ef4444', SOLTO = '#2dd4bf', ATIVO = '#fb923c', MEIO = '#facc15';
+const TENSO = '#ef4444', SOLTO = '#2dd4bf', ATIVO = '#fb923c', MEIO = '#6c67bd';
 
 function ossos(mov, j) {
   const o = COR.osso, s = [], osso = (a, b, w = 5) => { s.push(linha([entre(a, b, .06), entre(a, b, .94)], o, w), bola(entre(a, b, .05), w * .95, o), bola(entre(a, b, .95), w * .95, o)); };

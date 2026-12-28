@@ -270,7 +270,7 @@ Verifica: abre `http://localhost:8791/`, ingresa un correo falso y escribe "dói
 ### Paso 5: dibujar el movimiento 🤖
 
 En el kit completo, cada ejercicio es una lista de poses (cadera, hombro, manos, pies) y el programa `desenho/motor.js` genera el SVG
-animado. Copia las carpetas `desenho/` y `biblioteca/` del [repositorio](https://github.com/inematds/onde-doi-clinica) y ejecuta:
+animado. Copia las carpetas `desenho/` y `biblioteca/` del [repositorio](https://github.com/linnoff88-dev/arckhe-onde-doi-clinica) y ejecuta:
 
 ```bash
 node desenho/gerar.js biblioteca/exercicios.json /tmp/desenhos ponte
@@ -283,7 +283,7 @@ Verifica: la salida termina con `1 exercícios desenhados em /tmp/desenhos` (1 e
 Pega esto en Claude Code o en Codex, abierto en la carpeta `mini-clinica`:
 
 ```
-Esta carpeta tiene una versión pequeña de Onde Dói Clínica. El kit completo está en https://github.com/inematds/onde-doi-clinica.
+Esta carpeta tiene una versión pequeña de Onde Dói Clínica. El kit completo está en https://github.com/linnoff88-dev/arckhe-onde-doi-clinica.
 Lee los dos. Trae aquí, una pieza a la vez y con una prueba en cada una, en este orden: 1) aceptación del aviso de datos de salud y
 código de regreso (pessoas.py); 2) las palabras de alerta con negación ("não tenho febre", es decir, "no tengo fiebre", no cuenta), leyendo regras.json;
 3) la biblioteca con una única puerta de salida: solo sale un ejercicio con fuente y aprobado, y la aprobación se anula si el ejercicio cambia;

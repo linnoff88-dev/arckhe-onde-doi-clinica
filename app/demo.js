@@ -13,7 +13,7 @@ function triagem(id) {
 function exemplos(id) {
   const l = E.filter(e => e.regiao === id && e.fonte?.url);
   mostra(el('h2', {}, nome(id)), el('p', {}, 'Comece pelo jeito certo. Depois veja o erro comum e o que acontece por dentro.'), ...l.map(e => el('div', { style: 'margin-bottom:18px' }, cartaoExercicio({ ...e, erro: e.erro.texto, foto: true }, BIB, { largo: true }))),
-    el('p', { class: 'cartao' }, el('b', {}, 'Na versão com fisioterapeuta, '), 'você conta depois como foi, a dor de 0 a 10 fica registrada e ele acompanha pelo painel. ', el('a', { href: 'https://inematds.github.io/onde-doi-clinica/app/painel/' }, 'Ver o painel de exemplo')));
+    el('p', { class: 'cartao' }, el('b', {}, 'Na versão com fisioterapeuta, '), 'você conta depois como foi, a dor de 0 a 10 fica registrada e ele acompanha pelo painel. ', el('a', { href: 'https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/app/painel/' }, 'Ver o painel de exemplo')));
 }
 function ler(t) {
   const x = G.entender(t);

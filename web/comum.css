@@ -1,12 +1,12 @@
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#2c2c37;--txt:#e9e9ee;--mut:#a2a2ae;--amb:#FACC15;--tinta:#1a1206;--link:#FACC15;--ok:#4ade80;--bad:#f87171;--aviso:#fbbf24}
-@media(prefers-color-scheme:light){:root{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#d9dce4;--txt:#1a1a22;--mut:#5b5b68;--link:#854d0e;--ok:#166534;--bad:#b91c1c;--aviso:#92400e}}
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#2c2c37;--txt:#e9e9ee;--mut:#a2a2ae;--amb:#6C67BD;--tinta:#0a0a14;--link:#6C67BD;--ok:#4ade80;--bad:#f87171;--aviso:#AA85B1}
+@media(prefers-color-scheme:light){:root{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#d9dce4;--txt:#1a1a22;--mut:#5b5b68;--link:#6C67BD;--ok:#166534;--bad:#b91c1c;--aviso:#6C67BD}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 Inter,system-ui,sans-serif}
 h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.2;margin:0 0 .5em}
 a{color:var(--link)}[hidden]{display:none!important}
 button,.bt{font:600 16px/1.2 Sora,Inter,system-ui,sans-serif;background:var(--amb);color:var(--tinta);border:0;border-radius:10px;padding:12px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
 button.leve,.bt.leve{background:transparent;color:var(--txt);border:1px solid var(--line)}button.perigo{background:transparent;color:var(--bad);border:1px solid var(--bad)}
-button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #38bdf8;outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #697B93;outline-offset:2px}
 input,textarea,select{font:16px/1.4 inherit;font-family:inherit;width:100%;background:var(--bg2);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:11px 12px;min-height:44px}
 label{display:block;font-weight:600;margin:14px 0 6px}label.caixa{display:flex;gap:10px;font-weight:400;align-items:flex-start}label.caixa input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px}
 .topo{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--line)}.topo b{font-family:Sora,sans-serif}.topo .d{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}

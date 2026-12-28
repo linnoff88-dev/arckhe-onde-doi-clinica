@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onde Dói Clínica — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Onde Dói Clínica</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Onde Dói Clínica</h1>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<h2>O que é</h2>
+<p>Um site de conversa e um painel para o fisioterapeuta acompanhar quem está com dor entre uma sessão e outra. A pessoa</p>
+<p>entra com e-mail ou telefone, conta onde dói com as próprias palavras, passa pela triagem de sinais de alerta e recebe</p>
+<p>exercícios animados: o jeito certo, o erro comum e o que acontece por dentro. Depois ela volta e conta como foi. O painel</p>
+<p>mostra a dor ao longo dos dias, os alertas, a fila de dúvidas e a conversa inteira. Não faz diagnóstico.</p>
+<ul>
+<li><strong>Demonstração (diga a dor, veja os exemplos, sem cadastro):</strong> https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/app/</li>
+<li><strong>Painel de exemplo, com pessoas fictícias:</strong> https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/app/painel/</li>
+<li><strong>Construir do zero:</strong> <a href="PLAYBOOK.md">PLAYBOOK.md</a> · <strong>O que falta:</strong> <a href="ROADMAP.md">ROADMAP.md</a> · <strong>De onde vem cada exercício:</strong> <a href="FONTES.md">FONTES.md</a></li>
+</ul>
+<p>O GitHub Pages só mostra páginas prontas. Cadastro, conversa gravada e painel de verdade rodam no seu computador ou servidor.</p>
+<h2>Peça para a sua IA</h2>
+<pre>
+Leia o repositório https://github.com/linnoff88-dev/arckhe-onde-doi-clinica (o README, o FONTES.md e o ROADMAP.md). Sou
+fisioterapeuta. Me explique em linguagem simples o que o sistema faz, o que ele não faz e o que eu preciso conferir
+antes de usar com paciente. Não instale nem mude nada antes do meu sim.
+</pre>
+<h2>Quanto custa</h2>
+<p>O guia, a demonstração e o kit são grátis. Usar no seu computador não tem cobrança por uso. Criar exercícios novos usa a</p>
+<p>assinatura do Claude ou do ChatGPT que você já tem. Para abrir a pacientes fora da clínica, você precisa de um servidor:</p>
+<p>confira o preço no site oficial de quem for contratar.</p>
+<ul>
+<li><strong>🧠 IA:</strong> opcional. Cria exercício (<code>./clinica gerar</code>) ou foto (<code>./clinica foto</code>). Gasta o limite do seu plano; as chaves de API do ambiente são retiradas antes de chamar a IA.</li>
+<li><strong>⚙️ Programa, sem IA:</strong> conversa, triagem, animações e painel.</li>
+<li><strong>🔌 Serviço externo:</strong> nenhum vem ligado. E-mail, Telegram e WhatsApp são opcionais, com as suas contas.</li>
+</ul>
+<h2>O que vem no kit</h2>
+<p>Este kit serve para você acompanhar quem está com dor entre uma sessão e outra. Para isso, você recebe:</p>
+<p><strong>As peças principais</strong></p>
+<ul>
+<li><strong><a href="web/index.html">Site de conversa</a></strong>: cadastro com e-mail ou telefone, conversa livre, triagem e exercícios.</li>
+<li><strong><a href="web/painel.js">Painel do fisioterapeuta</a></strong>: alertas, fila, evolução da dor, plano, anotações e resposta, com senha.</li>
+<li><strong><a href="biblioteca/exercicios.json">Biblioteca de 20 exercícios</a></strong>: 8 regiões do corpo, com três animações, GIF, foto, passos, dose e fonte.</li>
+<li><strong><a href="clinica_app/gerar.py">Criador de exercícios</a></strong>: pede um exemplo novo ao Claude Code ou ao Codex e guarda como rascunho.</li>
+<li><strong><a href="clinica_app/canais.py">Ligações com e-mail, Telegram e WhatsApp</a></strong>: desligadas por padrão.</li>
+</ul>
+<p><strong>O que vem junto</strong></p>
+<ul>
+<li><strong><a href="app/index.html">Demonstração</a></strong> e <strong><a href="app/painel/index.html">painel de exemplo</a></strong>: abrem no navegador, sem servidor.</li>
+<li><strong><a href="clinica_app/exemplo.py">Pessoas fictícias</a></strong>: enchem o painel para você conhecer.</li>
+<li><strong><a href="exemplos/rascunho-posterior-coxa.json">Exemplo de rascunho feito pela IA</a></strong>: mostra o formato de um exercício.</li>
+<li><strong><a href="FONTES.md">Fontes</a></strong>, <strong><a href="PLAYBOOK.md">playbook</a></strong>, <strong><a href="ROADMAP.md">próximos passos</a></strong> e <strong><a href="tests">testes</a></strong>.</li>
+</ul>
+<h2>Qual é a diferença para os projetos irmãos</h2>
+<table>
+<tr><th>Projeto</th><th>Para quem</th><th>Como funciona</th></tr>
+<tr><th><a href="https://github.com/linnoff88-dev/arckhe-onde-doi">Onde Dói</a></th><th>a pessoa sozinha</th><th>diz o lugar da dor e vê o movimento; nada fica guardado</th></tr>
+<tr><th><a href="https://github.com/linnoff88-dev/arckhe-onde-doi-dr">Onde Dói DR</a></th><th>profissional e paciente, sem servidor</th><th>o plano vai por link e o paciente manda o relatório</th></tr>
+<tr><th><a href="https://github.com/linnoff88-dev/arckhe-atende-fisioterapia">Atende Fisioterapia</a></th><th>a clínica</th><th>agenda, sessões, confirmações e exercícios prescritos</th></tr>
+<tr><th><strong>Onde Dói Clínica</strong></th><th>fisioterapeuta e paciente, com servidor</th><th>a conversa sobre a dor acontece no sistema e o registro é automático</th></tr>
+</table>
+<p>O catálogo e o motor de desenho começaram no Onde Dói; os 4 exercícios do NHS Royal Berkshire, o erro comum, a vista por</p>
+<p>dentro, as fotos, a conversa gravada e o painel são novos.</p>
+<hr>
+<h2>Instalação técnica</h2>
+<p>Precisa de Python 3.10 ou mais novo, sem nenhum pacote. Node 18 ou mais novo só para criar exercício e para um dos testes.</p>
+<p>Testado em Linux, com Python 3.12 e Node 24, em 27/12/2026.</p>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-onde-doi-clinica &amp;&amp; cd onde-doi-clinica
+python3 -m unittest discover -s tests   # 52 testes
+./clinica senha                         # cria a senha do painel (10 letras ou mais)
+./clinica exemplo                       # opcional: pessoas fictícias no painel
+./clinica abrir                         # site em http://localhost:8090/ e painel em /painel
+</pre>
+<p>Com Docker: <code>docker compose run --rm clinica python3 clinica senha</code> e depois <code>docker compose up -d --build</code>. A porta abre só em <code>127.0.0.1</code>.</p>
+<table>
+<tr><th>Comando</th><th>O que faz</th></tr>
+<tr><th><code>./clinica biblioteca</code></th><th>lista os exercícios e a situação de cada um</th></tr>
+<tr><th><code>./clinica gerar &quot;alongar atrás da coxa&quot; --regiao joelho [--motor codex]</code></th><th>pede um exemplo à IA; vira rascunho</th></tr>
+<tr><th><code>./clinica foto &lt;id&gt;</code></th><th>cria a foto de um rascunho pelo Codex (o Codex roda sem a proteção de pastas; precisa do ffmpeg)</th></tr>
+<tr><th><code>./clinica email</code></th><th>lê uma vez os e-mails novos, com o canal ligado</th></tr>
+<tr><th><code>./clinica backup copia.db</code></th><th>copia o banco com o sistema no ar (a pasta <code>dados/biblioteca</code> é copiada à parte)</th></tr>
+</table>
+<table>
+<tr><th>Arquivo</th><th>Para que serve</th></tr>
+<tr><th><code>clinica_app/conversa.py</code></th><th>a conversa: dor → triagem → nota → exercícios → como foi</th></tr>
+<tr><th><code>clinica_app/regras.py</code> e <code>biblioteca/regras.json</code></th><th>regiões, sinais de alerta e textos; a demo lê o mesmo JSON por <code>app/regras.js</code></th></tr>
+<tr><th><code>clinica_app/biblioteca.py</code></th><th>o portão único: só sai exercício com fonte e aprovado (ou da semente)</th></tr>
+<tr><th><code>clinica_app/pessoas.py</code></th><th>cadastro, código de volta, juntar e apagar ficha</th></tr>
+<tr><th><code>clinica_app/contato.py</code></th><th>ponto isolado da validação de contato (fase 2)</th></tr>
+<tr><th><code>clinica_app/painel.py</code>, <code>servidor.py</code>, <code>base.py</code></th><th>painel, HTTP e banco SQLite</th></tr>
+<tr><th><code>desenho/motor.js</code>, <code>gerar.js</code>, <code>gif.js</code></th><th>transformam as poses em SVG animado e GIF</th></tr>
+<tr><th><code>dados/</code></th><th>banco e rascunhos; fica fora do Git</th></tr>
+</table>
+<p><strong>Colocar para pacientes de fora:</strong> ponha um proxy com https (Caddy ou Nginx) na frente da porta 8090, defina <code>PUBLIC_URL</code></p>
+<p>no <code>.env</code> e peça ao proxy um limite de pedidos por endereço: atrás dele, o limite interno enxerga todo mundo como um só.</p>
+<p>Não abra a porta 8090 direto para a internet.</p>
+<p><strong>Ligar um canal:</strong> copie <code>.env.exemplo</code> para <code>.env</code>, preencha as linhas do canal e reinicie. O e-mail precisa de uma tarefa</p>
+<p>agendada que rode <code>./clinica email</code>; Telegram e WhatsApp chegam por webhook. Os três foram testados <strong>só com simulação local</strong>.</p>
+<p>No e-mail, <code>EMAIL_AUTENTICADOR</code> é obrigatório: mensagem sem o <code>dmarc=pass</code> do seu provedor não entra em ficha nenhuma, fica não</p>
+<p>lida na caixa e vira aviso no painel. Isso confere o domínio, não a pessoa que escreveu; e nada foi testado com uma caixa real. No e-mail e no Telegram vão a foto e o GIF; no WhatsApp, a foto com os passos.</p>
+<p><strong>Testes:</strong> triagem em toda região e em qualquer etapa, rascunho barrado em todos os canais, histórico que não abre só com o</p>
+<p>contato, senha do painel, e-mail com foto e GIF, Telegram e WhatsApp simulados, e a demo lendo a frase igual ao servidor.</p>
+<p>No navegador: <code>node tests/navegador.mjs</code> (precisa do Playwright) faz o caminho inteiro e fecha o servidor no fim.</p>
+<h2>O processo, do início ao fim</h2>
+<p>1. 🧠 Instalar, criar a senha e conferir a biblioteca no painel, tirando de uso o que não quiser. <code>./clinica senha</code> · <code>./clinica abrir</code></p>
+<p>2. ⚙️ A pessoa se cadastra em <code>/</code>, aceita o aviso e guarda o código.</p>
+<p>3. ⚙️ Conta a dor; o sistema faz a triagem. Sinal de alerta pausa os exercícios e vai para o topo do painel.</p>
+<p>4. ⚙️ Sem alerta, pergunta a dor de 0 a 10 e manda dois exercícios aprovados.</p>
+<p>5. ⚙️ A pessoa volta e conta como foi; a nota entra no gráfico.</p>
+<p>6. 🧠 O fisioterapeuta olha <code>/painel</code>: resolve alertas, responde a fila, ajusta o plano.</p>
+<p>7. 🤖 Faltou exercício: <code>./clinica gerar &quot;…&quot; --regiao …</code> → rascunho.</p>
+<p>8. 🧠 Ler a fonte, ver as animações e aprovar no painel. Só então chega ao paciente.</p>
+<p>9. ⚙️ Guardar cópia: <code>./clinica backup copia.db</code>.</p>
+<p>Para quem mexe no código: mudou pose → <code>node desenho/gerar.js</code> e <code>node desenho/gif.js</code>; mudou regra ou exemplo → <code>python3 ferramentas/exporta-exemplo.py</code>; depois os testes, commit e push (o Pages publica sozinho).</p>
+<h2>Defeitos conhecidos (abertos)</h2>
+<p>A revisão de 27/12/2026 reprovou esta versão. <strong>Não use com paciente antes de corrigir:</strong></p>
+<ul>
+<li>"Dor 9, hoje fiz 2": o sistema pergunta a dor de novo, mas não segura os exercícios; se a pessoa pedir "outro exercício", ele envia.</li>
+<li>"Não piorou ontem, mas hoje piorou": a negação da primeira parte anula a segunda, a ficha não pausa e o exercício pode sair.</li>
+<li>E-mail: com 50 mensagens recusadas na caixa, as seguintes não são lidas; e o botão "Já conferi" dá baixa também nos avisos que não couberam na tela.</li>
+<li>E-mail: o sistema confere o domínio de quem manda, não a pessoa, e nunca foi testado com uma caixa real. O canal vem desligado.</li>
+</ul>
+<h2>Limites</h2>
+<ul>
+<li>Nenhum fisioterapeuta revisou a biblioteca, e nenhum paciente real usou o sistema até agora.</li>
+<li>Liberar um alerta faz a conversa refazer a triagem; o que o fisioterapeuta manda pelo painel vai na hora.</li>
+<li>A triagem procura palavras conhecidas. Uma frase escrita de outro jeito pode passar; por isso a lista de sinais é sempre mostrada.</li>
+<li>O e-mail e o telefone não são confirmados (<a href="ROADMAP.md">fase 2</a>). Quem digita o contato de outra pessoa não vê a conversa dela.</li>
+<li>O alerta aparece no painel; ninguém recebe aviso no celular.</li>
+<li>O banco não é cifrado. Proteja o computador e a cópia de segurança.</li>
+<li>As regras da sua profissão sobre atendimento a distância e registro valem do mesmo jeito.</li>
+</ul>
+<p>Licença MIT.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-onde-doi-clinica">arckhe-onde-doi-clinica</a></div>
+</body>
+</html>

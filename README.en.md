@@ -9,8 +9,8 @@ signs in with an email address or phone number, says where it hurts in their own
 animated exercises: the right way, the common mistake and what happens inside the body. Later they come back and say how it went. The dashboard
 shows pain over the days, the alerts, the question queue and the whole conversation. It does not diagnose. The system's screens are in Portuguese.
 
-- **Demo (say where it hurts, see the examples, no sign-up):** https://inematds.github.io/onde-doi-clinica/app/
-- **Sample dashboard, with fictional people:** https://inematds.github.io/onde-doi-clinica/app/painel/
+- **Demo (say where it hurts, see the examples, no sign-up):** https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/app/
+- **Sample dashboard, with fictional people:** https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/app/painel/
 - **Build from scratch:** [PLAYBOOK.en.md](PLAYBOOK.en.md) · **What is still missing:** [ROADMAP.en.md](ROADMAP.en.md) · **Where each exercise comes from:** [FONTES.md](FONTES.md) (in Portuguese)
 
 GitHub Pages only shows ready-made pages. Sign-up, saved conversations and the real dashboard run on your computer or server.
@@ -18,7 +18,7 @@ GitHub Pages only shows ready-made pages. Sign-up, saved conversations and the r
 ## Ask your AI
 
 ```
-Read the repository https://github.com/inematds/onde-doi-clinica (the README, FONTES.md and ROADMAP.en.md). I am a
+Read the repository https://github.com/linnoff88-dev/arckhe-onde-doi-clinica (the README, FONTES.md and ROADMAP.en.md). I am a
 physiotherapist. Explain to me in plain language what the system does, what it does not do and what I need to check
 before using it with a patient. Do not install or change anything before I say yes.
 ```
@@ -56,9 +56,9 @@ This kit helps you follow up with people in pain between one session and the nex
 
 | Project | Who it is for | How it works |
 |---|---|---|
-| [Onde Dói](https://github.com/inematds/onde-doi) | the person on their own | says where it hurts and sees the movement; nothing is stored |
-| [Onde Dói DR](https://github.com/inematds/onde-doi-dr) | professional and patient, no server | the plan is sent by link and the patient sends back the report |
-| [Atende Fisioterapia](https://github.com/inematds/atende-fisioterapia) | the clinic | scheduling, sessions, confirmations and prescribed exercises |
+| [Onde Dói](https://github.com/linnoff88-dev/onde-doi) | the person on their own | says where it hurts and sees the movement; nothing is stored |
+| [Onde Dói DR](https://github.com/linnoff88-dev/onde-doi-dr) | professional and patient, no server | the plan is sent by link and the patient sends back the report |
+| [Atende Fisioterapia](https://github.com/linnoff88-dev/atende-fisioterapia) | the clinic | scheduling, sessions, confirmations and prescribed exercises |
 | **Onde Dói Clínica** | physiotherapist and patient, with a server | the conversation about pain happens in the system and the record is automatic |
 
 The catalogue and the drawing engine started in Onde Dói; the 4 exercises from NHS Royal Berkshire, the common mistake, the inside
@@ -72,7 +72,7 @@ Requires Python 3.10 or newer, with no packages. Node 18 or newer is needed only
 Tested on Linux, with Python 3.12 and Node 24, on 27/12/2026.
 
 ```bash
-git clone https://github.com/inematds/onde-doi-clinica && cd onde-doi-clinica
+git clone https://github.com/linnoff88-dev/arckhe-onde-doi-clinica && cd onde-doi-clinica
 python3 -m unittest discover -s tests   # 52 testes
 ./clinica senha                         # cria a senha do painel (10 letras ou mais)
 ./clinica exemplo                       # opcional: pessoas fictícias no painel

@@ -9,8 +9,8 @@ entra con correo o teléfono, cuenta dónde le duele con sus propias palabras, p
 ejercicios animados: la forma correcta, el error común y lo que pasa por dentro. Después vuelve y cuenta cómo le fue. El panel
 muestra el dolor a lo largo de los días, las alertas, la fila de dudas y la conversación completa. No hace diagnósticos. Las pantallas del sistema están en portugués.
 
-- **Demostración (di dónde duele, mira los ejemplos, sin registro):** https://inematds.github.io/onde-doi-clinica/app/
-- **Panel de ejemplo, con personas ficticias:** https://inematds.github.io/onde-doi-clinica/app/painel/
+- **Demostración (di dónde duele, mira los ejemplos, sin registro):** https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/app/
+- **Panel de ejemplo, con personas ficticias:** https://linnoff88-dev.github.io/arckhe-onde-doi-clinica/app/painel/
 - **Construir desde cero:** [PLAYBOOK.es.md](PLAYBOOK.es.md) · **Lo que falta:** [ROADMAP.es.md](ROADMAP.es.md) · **De dónde viene cada ejercicio:** [FONTES.md](FONTES.md) (en portugués)
 
 GitHub Pages solo muestra páginas ya listas. El registro, la conversación guardada y el panel real funcionan en tu computadora o servidor.
@@ -18,7 +18,7 @@ GitHub Pages solo muestra páginas ya listas. El registro, la conversación guar
 ## Pídeselo a tu IA
 
 ```
-Lee el repositorio https://github.com/inematds/onde-doi-clinica (el README.es.md, el FONTES.md, que está en portugués, y el ROADMAP.es.md). Soy
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-onde-doi-clinica (el README.es.md, el FONTES.md, que está en portugués, y el ROADMAP.es.md). Soy
 fisioterapeuta. Explícame en lenguaje sencillo qué hace el sistema, qué no hace y qué necesito revisar
 antes de usarlo con pacientes. No instales ni cambies nada antes de que yo diga que sí.
 ```
@@ -56,9 +56,9 @@ Este kit sirve para que acompañes a quien tiene dolor entre una sesión y otra.
 
 | Proyecto | Para quién | Cómo funciona |
 |---|---|---|
-| [Onde Dói](https://github.com/inematds/onde-doi) | la persona sola | dice dónde le duele y ve el movimiento; no se guarda nada |
-| [Onde Dói DR](https://github.com/inematds/onde-doi-dr) | profesional y paciente, sin servidor | el plan se envía por enlace y el paciente manda el informe |
-| [Atende Fisioterapia](https://github.com/inematds/atende-fisioterapia) | la clínica | agenda, sesiones, confirmaciones y ejercicios indicados |
+| [Onde Dói](https://github.com/linnoff88-dev/onde-doi) | la persona sola | dice dónde le duele y ve el movimiento; no se guarda nada |
+| [Onde Dói DR](https://github.com/linnoff88-dev/onde-doi-dr) | profesional y paciente, sin servidor | el plan se envía por enlace y el paciente manda el informe |
+| [Atende Fisioterapia](https://github.com/linnoff88-dev/atende-fisioterapia) | la clínica | agenda, sesiones, confirmaciones y ejercicios indicados |
 | **Onde Dói Clínica** | fisioterapeuta y paciente, con servidor | la conversación sobre el dolor ocurre en el sistema y el registro es automático |
 
 El catálogo y el motor de dibujo comenzaron en Onde Dói; los 4 ejercicios del NHS Royal Berkshire, el error común, la vista por
@@ -72,7 +72,7 @@ Necesita Python 3.10 o más reciente, sin ningún paquete. Node 18 o más recien
 Probado en Linux, con Python 3.12 y Node 24, el 27/12/2026.
 
 ```bash
-git clone https://github.com/inematds/onde-doi-clinica && cd onde-doi-clinica
+git clone https://github.com/linnoff88-dev/arckhe-onde-doi-clinica && cd onde-doi-clinica
 python3 -m unittest discover -s tests   # 52 testes
 ./clinica senha                         # cria a senha do painel (10 letras ou mais)
 ./clinica exemplo                       # opcional: pessoas fictícias no painel

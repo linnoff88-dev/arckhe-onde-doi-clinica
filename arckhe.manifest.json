@@ -1,0 +1,41 @@
+{
+ "schema": "arckhe/v1",
+ "repo": "arckhe-onde-doi-clinica",
+ "nucleo": "N9",
+ "pilar": "",
+ "camada": "projeto",
+ "ponto_entrada": "",
+ "entry_point_curatorado": false,
+ "capacidades": [
+  "curso"
+ ],
+ "dependencias": [],
+ "irmaos_recomendados": [
+  "arckhe-aclima",
+  "arckhe-alerta-conserta-motor",
+  "arckhe-apipxinter"
+ ],
+ "evidencias": {
+  "capa": true,
+  "favicon": true,
+  "index_raiz": true,
+  "guia_bytes": 15070,
+  "rota_conteudo": "guia/index.html",
+  "guia_en": false,
+  "guia_es": false,
+  "testes": true,
+  "codigo": false,
+  "readme_generico": false
+ },
+ "rubrica": {
+  "conteudo": 15,
+  "descoberta": 20,
+  "executabilidade": 8,
+  "navegacao": 20,
+  "conectividade": 0,
+  "total": 63
+ },
+ "origem": "reconciliado-2026-12-28",
+ "fonte_unica": "NUCLEOS.md + _49_nucleos_map.json",
+ "nucleo_titulo": "Verticais de negócio / atendimento (atende-*, reserva-*)"
+}

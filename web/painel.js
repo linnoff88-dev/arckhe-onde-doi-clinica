@@ -59,9 +59,9 @@ function grafico(rs) {
   const s = document.createElementNS(NS, 'svg'), a = (t, at, tx) => { const e = document.createElementNS(NS, t); for (const k in at) e.setAttribute(k, at[k]); if (tx) e.textContent = tx; s.append(e); };
   s.setAttribute('viewBox', `0 0 ${W} ${H}`); s.setAttribute('class', 'dor'); s.setAttribute('role', 'img'); s.setAttribute('aria-label', 'Dor ao longo do tempo: ' + d.map(r => r.dor).join(', '));
   for (const v of [0, 5, 10]) { a('line', { x1: 28, x2: W - 10, y1: y(v), y2: y(v), stroke: 'currentColor', 'stroke-opacity': .18 }); a('text', { x: 4, y: y(v) + 4 }, String(v)); }
-  a('polyline', { points: d.map((r, i) => x(i) + ',' + y(r.dor)).join(' '), fill: 'none', stroke: '#eab308', 'stroke-width': 3 });
+  a('polyline', { points: d.map((r, i) => x(i) + ',' + y(r.dor)).join(' '), fill: 'none', stroke: '#6c67bd', 'stroke-width': 3 });
   const passo = Math.ceil(d.length / 8);
-  d.forEach((r, i) => { a('circle', { cx: x(i), cy: y(r.dor), r: 5, fill: '#eab308' }); a('text', { x: x(i) - 4, y: y(r.dor) - 9 }, String(r.dor)); if (i % passo === 0) a('text', { x: x(i) - 14, y: H - 4 }, r.quando.slice(8, 10) + '/' + r.quando.slice(5, 7)); });
+  d.forEach((r, i) => { a('circle', { cx: x(i), cy: y(r.dor), r: 5, fill: '#6c67bd' }); a('text', { x: x(i) - 4, y: y(r.dor) - 9 }, String(r.dor)); if (i % passo === 0) a('text', { x: x(i) - 14, y: H - 4 }, r.quando.slice(8, 10) + '/' + r.quando.slice(5, 7)); });
   return s;
 }
 async function ficha(id) {

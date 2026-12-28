@@ -270,7 +270,7 @@ Check: open `http://localhost:8791/`, type a made-up email, then write "dói o j
 ### Step 5: draw the movement 🤖
 
 In the full kit, each exercise is a list of poses (hip, shoulder, hands, feet), and the program `desenho/motor.js` creates the animated
-SVG. Copy the `desenho/` and `biblioteca/` folders from the [repository](https://github.com/inematds/onde-doi-clinica) and run:
+SVG. Copy the `desenho/` and `biblioteca/` folders from the [repository](https://github.com/linnoff88-dev/arckhe-onde-doi-clinica) and run:
 
 ```bash
 node desenho/gerar.js biblioteca/exercicios.json /tmp/desenhos ponte
@@ -283,7 +283,7 @@ Check: the output ends with `1 exercícios desenhados em /tmp/desenhos` (1 exerc
 Paste this into Claude Code or Codex, opened in the `mini-clinica` folder:
 
 ```
-This folder has a small version of Onde Dói Clínica. The full kit is at https://github.com/inematds/onde-doi-clinica.
+This folder has a small version of Onde Dói Clínica. The full kit is at https://github.com/linnoff88-dev/arckhe-onde-doi-clinica.
 Read both. Bring over here, one part at a time and with a test for each, in this order: 1) acceptance of the health data notice and
 return code (pessoas.py); 2) the warning words with negation ("não tenho febre", meaning "I don't have a fever", does not count), reading regras.json;
 3) the library with a single gate: an exercise is only sent if it has a source and is approved, and the approval is dropped if the exercise changes;

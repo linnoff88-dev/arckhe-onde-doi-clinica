@@ -14,5 +14,5 @@
 cd ~/projetos/onde-doi-clinica && python3 -m unittest discover -s tests
 python3 ~/projetos/wifi/scripts/revisor-nota.py pendentes --fluxo guia --item onde-doi-clinica
 # material de retomada: ~/projetos/output/onde-doi-clinica-guia/retomar/ (corpo.py gera o corpo do guia; portal.py edita o portal)
-# post: ~/projetos/output/posts-telegram/2026-12-28-onde-doi-clinica.md + capas/onde-doi-clinica.jpg (grupo INEMA.VIBE)
+# post: ~/projetos/output/posts-telegram/2026-12-28-onde-doi-clinica.md + capas/onde-doi-clinica.jpg (grupo ARCKHÉ AI.VIBE)
 ```

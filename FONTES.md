@@ -17,7 +17,7 @@ painel e tira de uso o que não quiser.
 | Figura 4, joelho ao ombro oposto | [NHS Leicester, quadril](http://yourhealth.leicestershospitals.nhs.uk/library/csi/therapies/physiotherapy/1475-strengthening-exercises-and-advice-for-hip-pain/file) |
 | Dedos para cima e para baixo | [NHS Leicester, punho](https://yourhealth.leicestershospitals.nhs.uk/library/csi/therapies/physiotherapy/1202-finger-hand-and-wrist-exercises-for-sprains-and-injury/file) |
 
-Os 16 primeiros vêm do [Onde Dói](https://github.com/inematds/onde-doi), com as fontes conferidas em 15/12/2026. Os 4 do
+Os 16 primeiros vêm do [Onde Dói](https://github.com/linnoff88-dev/onde-doi), com as fontes conferidas em 15/12/2026. Os 4 do
 Royal Berkshire são novos, com o folheto lido em 27/12/2026. Nesse dia abrimos de novo as outras fontes, menos a do NHS Newcastle (gato), que recusou o acesso automático.
 
 ## O que é da fonte e o que é nosso
